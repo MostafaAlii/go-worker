@@ -1,0 +1,15 @@
+app:
+  name: go-worker
+  port: 8080
+  env: development
+
+worker:
+  workers: 5
+  queue_buffer: 100
+
+storage:
+  base_path: "./storage"
+
+logging:
+  level: debug
+  file: "./storage/logs/app.log"

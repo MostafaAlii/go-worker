@@ -1,0 +1,4 @@
+while ($true) {
+    Start-Sleep -Seconds 600   # يعني 10 دقائق
+    [console]::beep(1000,500)  # صوت تنبيه
+}
